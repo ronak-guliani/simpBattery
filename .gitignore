@@ -1,0 +1,34 @@
+# Xcode build files
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Precompiled modules
+*.pcm
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode state
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+
+# Archives
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.pins
+Package.resolved
